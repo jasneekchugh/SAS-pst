@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-24T15:25:39.187182Z",
+  "_captured_run_id": "r_f4e3e564a8b44d21bb3d7a0a7a0b7c52",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PST has 8 observations and 2 variables.",
+    "NOTE: There were 8 observations read from the data set WORK.PST.",
+    "NOTE: The data set WORK.JASNEEK has 8 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

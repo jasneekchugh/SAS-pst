@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_rank_groups",
+  "source_file": "17Nov SA.sas",
+  "source_blob_sha": "6d5509013f8d356550a5808e51e7dc2e14e95d37",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "PROC RANK groups=4 on sashelp.class weight, then PROC MEANS by rank group; the step writing to /folders/myfolders is left out"
+}

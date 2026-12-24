@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_means_percentiles",
+  "source_file": "16Nov SA.sas",
+  "source_blob_sha": "5fe44766d21aa7c65a9338b9bc2f8bee4c5a8005",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "PROC MEANS on sashelp.class: default stats, CLASS, PRINTALL, P25/P50/P37; the earlier DATA step writing to /folders/myfolders and the LIBNAME are left out"
+}

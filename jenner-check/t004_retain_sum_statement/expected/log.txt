@@ -1,0 +1,147 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* A new variable is always initialized to missing in every iteration */
+5          data IN;
+6          set sashelp.class;
+7          CT= SUM(CT, age);
+8          run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.IN has 19 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+9
+10         /* If retain, it will KEEP THAT value*/
+11         data IN;
+12         set sashelp.class;
+13         retain CT;
+14         CT= SUM(CT, age);
+15         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.IN has 19 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+16
+17         data IN;
+18         set sashelp.class;
+19         CT=0;
+20         CT= SUM(CT, age);
+21         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.IN has 19 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+22
+23         data IN;
+24         set sashelp.class;
+25         retain CT 2000;
+26         CT= SUM(CT, age);
+27         run;
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.IN has 19 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+28
+29         data num;
+30         input num@@;
+31         datalines;
+33         ;
+34         run;
+
+NOTE: The data set WORK.NUM has 5 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36
+37         data out;
+38         set num;
+39         retain tot 0;
+40         tot= tot+ num;
+41         run;
+
+NOTE: There were 5 observations read from the data set WORK.NUM.
+NOTE: The data set WORK.OUT has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         data num;
+44         input num@@;
+45         datalines;
+47         ;
+48         run;
+
+NOTE: The data set WORK.NUM has 5 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49
+50
+51         data out;
+52         set num;
+53         retain tot 0;
+54         tot= tot+ num;
+55         run;
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      3 at 54:9
+
+NOTE: There were 5 observations read from the data set WORK.NUM.
+NOTE: The data set WORK.OUT has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+56
+57         data num;
+58         input num@@;
+59         datalines;
+61         ;
+62         run;
+
+NOTE: The data set WORK.NUM has 5 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64
+65         data out;
+66         set num;
+67         retain tot ;
+68         tot= sum(tot, num);
+69         run;
+
+NOTE: There were 5 observations read from the data set WORK.NUM.
+NOTE: The data set WORK.OUT has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
