@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_retain_sum_statement",
+  "source_file": "23NOV SB.sas",
+  "source_blob_sha": "ddb2f4fc42cefc44e0e3d45f231f2ec02e039c1d",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "SUM() with and without RETAIN, RETAIN with initial value, running totals with missing values; the trailing incomplete IF STATEMENTS section is left out"
+}

@@ -1,0 +1,73 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Assignment */
+5          /* Data set */
+6
+7          DATA TEST;
+8          input HID $PID $@@;
+9          datalines;
+15         ;
+16         RUN;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.TEST has 12 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         /* Data step that find HID with PID only */
+19         proc sort data=test;
+20         by hid;
+21         run;
+NOTE: There were 12 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.TEST has 12 observations and 2 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+22
+23         data T1;
+24         set test;
+25         by hid;
+26         if first.hid=1 and last.hid=1;
+27         run;
+
+NOTE: There were 12 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.T1 has 2 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29
+30         /* show all the obs for the HIDs with multiple PIDs */
+31
+32         data t2;
+33         set test;
+34         by hid;
+35         if (first.hid = 1 and last.hid = 0)
+36         or (first.hid =0  and last.hid=0)
+37         or (first.hid=0 and last.hid =1)
+38         ;
+39         run;
+
+NOTE: There were 12 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.T2 has 10 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41
+42
+43
+44
+45
+46

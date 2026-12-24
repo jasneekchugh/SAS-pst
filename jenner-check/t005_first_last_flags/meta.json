@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_first_last_flags",
+  "source_file": "A 01DEC.sas",
+  "source_blob_sha": "918bcf58630d943772864d9366259f10dec9d59d",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "first.hid/last.hid filters to find single-PID and multi-PID households; unmodified file"
+}

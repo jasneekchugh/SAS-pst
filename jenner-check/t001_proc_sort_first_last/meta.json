@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_sort_first_last",
+  "source_file": "Proc Sort Examples (Data- SASHELP.sas",
+  "source_blob_sha": "c69635df0ea9450c1442cd3673637246d731b580",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "PROC SORT plus first./last. BY-group DATA steps (max, running count, sum, per-year totals); sashelp.prdsal2 reads redirected to a 12-row stand-in work.prdsal2 created in autoexec.sas"
+}

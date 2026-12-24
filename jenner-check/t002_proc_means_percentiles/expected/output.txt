@@ -1,0 +1,83 @@
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     1
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     Age         19      13.1578947       1.5004873      11.0000000      16.0000000
+                     Height      19      61.3210526       5.0685938      52.5000000      70.5000000
+                     Weight      19      97.2105263      23.3947500      58.0000000     145.0000000
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     2
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Height
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           19      61.3210526       5.0685938      52.5000000      70.5000000
+                           ------------------------------------------------------------------
+
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     3
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Height
+
+                                                              Mean
+                                                      ------------
+                                                        61.3210526
+                                                      ------------
+
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     4
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : Height
+
+                                                    N
+                                                  Obs            Mean
+                                                  -------------------
+                                                   19      61.3210526
+                                                  -------------------
+
+
+                                              Analysis Variable : Height
+
+                                                        N
+                                               Sex    Obs            Mean
+                                               --------------------------
+                                               F        9      58.9000000
+
+                                               M       10      63.5000000
+                                               --------------------------
+
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     5
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Height
+
+                                                 25th Pctl       50th Pctl
+                                              ----------------------------
+                                                57.0000000      61.8000000
+                                              ----------------------------
+
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     6
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Height
+
+                                                         37th Pctl
+                                                      ------------
+                                                        60.5000000
+                                                      ------------
+

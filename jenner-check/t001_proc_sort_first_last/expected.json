@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-24T15:25:39.180886Z",
+  "_captured_run_id": "r_fcd3fc53d4f8435880fe519fc0698304",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PRDSAL2 has 12 observations and 5 variables.",
+    "NOTE: There were 12 observations read from the data set WORK.PRDSAL2.",
+    "NOTE: The data set WORK.T1 has 12 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

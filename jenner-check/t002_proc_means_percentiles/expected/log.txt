@@ -1,0 +1,76 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc means data=sashelp.class;
+5          run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+6
+7          proc means data=sashelp.class;
+8          Var height;
+9          run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10
+11         proc means data=sashelp.class mean mean;
+12         Var height;
+13         run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14
+15
+16         proc means data=sashelp.class MEAN PRINTALL;
+17         CLASS SEX;
+18         Var height;
+19         run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc means data=sashelp.class P25 P50;
+22         Var height;
+23         run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         proc means data=sashelp.class P37;
+26         Var height;
+27
+28         run;
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39

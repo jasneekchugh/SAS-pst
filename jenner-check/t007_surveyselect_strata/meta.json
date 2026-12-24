@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_surveyselect_strata",
+  "source_file": "23NOV SA.sas",
+  "source_blob_sha": "c973ebb9c8bad678db015a02299429617f05099e",
+  "source_commit": "e9b3303cf355e9852b6c5ba5705959dca2ba44e5",
+  "notes": "RANUNI shuffle and PROC SURVEYSELECT (SAMPSIZE, RATE, STRATA, OUTALL); a DATA PST; header added before the datalines block, and the unsorted-STRATA step omitted"
+}

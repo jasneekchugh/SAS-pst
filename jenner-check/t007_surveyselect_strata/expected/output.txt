@@ -1,0 +1,66 @@
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     1
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                            Input Data Set         PST     
+                                            Random Number Seed     20200102
+                                            Sample Size            4       
+                                            Selection Probability  0.5     
+                                            Sampling Weight        2       
+                                            Output Data Set        ASWIN   
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     2
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                              Input Data Set         PST     
+                                              Random Number Seed     213     
+                                              Sampling Rate          0.6     
+                                              Selection Probability  0.625   
+                                              Sampling Weight        1.6     
+                                              Output Data Set        ASWIN   
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     3
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                              Input Data Set         PST     
+                                              Random Number Seed     213     
+                                              Sampling Rate          0.4     
+                                              Selection Probability  0.5     
+                                              Sampling Weight        2       
+                                              Output Data Set        ASWIN   
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     4
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+                                        Strata Variable   STATE                 
+
+                                              Input Data Set         PST1    
+                                              Random Number Seed     213     
+                                              Stratum Sampling Rate  0.4     
+                                              Number of Strata       4       
+                                              Total Sample Size      4       
+                                              Output Data Set        ASWIN   
+
+                                                   The Jenner System             15:25 Thursday, December 24, 2026     5
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+                                        Strata Variable   STATE                 
+
+                                              Input Data Set         PST1    
+                                              Random Number Seed     213     
+                                              Stratum Sampling Rate  0.4     
+                                              Number of Strata       4       
+                                              Total Sample Size      4       
+                                              Output Data Set        ASWIN   
